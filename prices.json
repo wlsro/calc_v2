@@ -1,0 +1,5655 @@
+{
+  "baguette": [
+    {
+      "article": "095-006-5",
+      "model": "095",
+      "color": "006-5",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/4/item_1040/molding-095-006-5.jpg"
+    },
+    {
+      "article": "095-011-157",
+      "model": "095",
+      "color": "011-157",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/4/item_1041/molding-095-011-157.jpg"
+    },
+    {
+      "article": "095-015",
+      "model": "095",
+      "color": "015",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/4/item_1043/molding-095-015-3.jpg"
+    },
+    {
+      "article": "095-X048",
+      "model": "095",
+      "color": "X048",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/6/item_1060/molding-095-X048.jpg"
+    },
+    {
+      "article": "095-X073",
+      "model": "095",
+      "color": "X073",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/6/item_1062/molding-095-X073.jpg"
+    },
+    {
+      "article": "095-1105",
+      "model": "095",
+      "color": "1105",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/4/item_1049/molding-095-1105-44V.jpg"
+    },
+    {
+      "article": "095-1112",
+      "model": "095",
+      "color": "1112",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/5/item_1050/molding-095-1112.jpg"
+    },
+    {
+      "article": "095-2077",
+      "model": "095",
+      "color": "2077",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/5/item_1051/molding-095-2077.jpg"
+    },
+    {
+      "article": "095-3108",
+      "model": "095",
+      "color": "3108",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/3/7/item_1378/molding-095-3108.jpg"
+    },
+    {
+      "article": "095-647-1",
+      "model": "095",
+      "color": "647-1",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/4/item_1047/molding-095-647.jpg"
+    },
+    {
+      "article": "095-7160",
+      "model": "095",
+      "color": "7160",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/5/item_1055/molding-095-7160.jpg"
+    },
+    {
+      "article": "095-7191-7",
+      "model": "095",
+      "color": "7191-7",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/5/item_1056/molding-095-7191-7.jpg"
+    },
+    {
+      "article": "095-X003",
+      "model": "095",
+      "color": "X003",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/5/item_1058/molding-095-X003-5.jpg"
+    },
+    {
+      "article": "095-012-57",
+      "model": "095",
+      "color": "012-57",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/4/item_1042/molding-095-012-57.jpg"
+    },
+    {
+      "article": "095-X036",
+      "model": "095",
+      "color": "X036",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/5/item_1059/molding-095-X036.jpg"
+    },
+    {
+      "article": "095-926S",
+      "model": "095",
+      "color": "926S",
+      "pricePerMeter": 162.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": "https://www.dart-molding.com/upload/dart/shop_4/1/0/4/item_1048/molding-095-926S.jpg"
+    },
+    {
+      "article": "115-006-5",
+      "model": "115",
+      "color": "006-5",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-036",
+      "model": "115",
+      "color": "036",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-1112",
+      "model": "115",
+      "color": "1112",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-1399",
+      "model": "115",
+      "color": "1399",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-152",
+      "model": "115",
+      "color": "152",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-3009",
+      "model": "115",
+      "color": "3009",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-3061",
+      "model": "115",
+      "color": "3061",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-3062",
+      "model": "115",
+      "color": "3062",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-598",
+      "model": "115",
+      "color": "598",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-812",
+      "model": "115",
+      "color": "812",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-X048",
+      "model": "115",
+      "color": "X048",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-X817",
+      "model": "115",
+      "color": "X817",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "115-X926",
+      "model": "115",
+      "color": "X926",
+      "pricePerMeter": 198.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "129A-453",
+      "model": "129A",
+      "color": "453",
+      "pricePerMeter": 154.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "129A-602",
+      "model": "129A",
+      "color": "602",
+      "pricePerMeter": 154.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "129A-7191-2",
+      "model": "129A",
+      "color": "7191-2",
+      "pricePerMeter": 154.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "129A-7191-3",
+      "model": "129A",
+      "color": "7191-3",
+      "pricePerMeter": 154.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "129A-7191-8",
+      "model": "129A",
+      "color": "7191-8",
+      "pricePerMeter": 154.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "129А-015-3S",
+      "model": "129А",
+      "color": "015-3S",
+      "pricePerMeter": 154.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "129А-120G",
+      "model": "129А",
+      "color": "120G",
+      "pricePerMeter": 154.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "129А-261S",
+      "model": "129А",
+      "color": "261S",
+      "pricePerMeter": 154.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "129А-308",
+      "model": "129А",
+      "color": "308",
+      "pricePerMeter": 154.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "3-015",
+      "model": "3",
+      "color": "015",
+      "pricePerMeter": 192.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "3-015-3S",
+      "model": "3",
+      "color": "015-3S",
+      "pricePerMeter": 192.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "3-1A",
+      "model": "3",
+      "color": "1A",
+      "pricePerMeter": 192.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "3-2171",
+      "model": "3",
+      "color": "2171",
+      "pricePerMeter": 192.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM1512-032",
+      "model": "AM1512",
+      "color": "032",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1512-0544",
+      "model": "AM1512",
+      "color": "0544",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1512-453",
+      "model": "AM1512",
+      "color": "453",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1512-537",
+      "model": "AM1512",
+      "color": "537",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1512-580",
+      "model": "AM1512",
+      "color": "580",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1512-6004",
+      "model": "AM1512",
+      "color": "6004",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1512-602",
+      "model": "AM1512",
+      "color": "602",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1512-614",
+      "model": "AM1512",
+      "color": "614",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1512-7191-8",
+      "model": "AM1512",
+      "color": "7191-8",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1512-953-3",
+      "model": "AM1512",
+      "color": "953-3",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1512-X052",
+      "model": "AM1512",
+      "color": "X052",
+      "pricePerMeter": 92.0,
+      "width": 12.5,
+      "additionalSize": 12.5,
+      "img": ""
+    },
+    {
+      "article": "AM1513-012-57",
+      "model": "AM1513",
+      "color": "012-57",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1513-015-3",
+      "model": "AM1513",
+      "color": "015-3",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1513-18168-3",
+      "model": "AM1513",
+      "color": "18168-3",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1513-1818-2",
+      "model": "AM1513",
+      "color": "1818-2",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1513-18217-1",
+      "model": "AM1513",
+      "color": "18217-1",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1513-3017-5",
+      "model": "AM1513",
+      "color": "3017-5",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1513-3031-1",
+      "model": "AM1513",
+      "color": "3031-1",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1513-5045",
+      "model": "AM1513",
+      "color": "5045",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1513-B186",
+      "model": "AM1513",
+      "color": "B186",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-006",
+      "model": "AM1515",
+      "color": "006",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-0100",
+      "model": "AM1515",
+      "color": "0100",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-015-3",
+      "model": "AM1515",
+      "color": "015-3",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-032",
+      "model": "AM1515",
+      "color": "032",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-036",
+      "model": "AM1515",
+      "color": "036",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-052",
+      "model": "AM1515",
+      "color": "052",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-055",
+      "model": "AM1515",
+      "color": "055",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-1013",
+      "model": "AM1515",
+      "color": "1013",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-1112",
+      "model": "AM1515",
+      "color": "1112",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-1261",
+      "model": "AM1515",
+      "color": "1261",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-2552",
+      "model": "AM1515",
+      "color": "2552",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-273",
+      "model": "AM1515",
+      "color": "273",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-3310",
+      "model": "AM1515",
+      "color": "3310",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-408",
+      "model": "AM1515",
+      "color": "408",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM2001515-412",
+      "model": "AM2001515",
+      "color": "412",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-434",
+      "model": "AM1515",
+      "color": "434",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-453",
+      "model": "AM1515",
+      "color": "453",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-467",
+      "model": "AM1515",
+      "color": "467",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-5031",
+      "model": "AM1515",
+      "color": "5031",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-5085",
+      "model": "AM1515",
+      "color": "5085",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-50U",
+      "model": "AM1515",
+      "color": "50U",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-537",
+      "model": "AM1515",
+      "color": "537",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-6004",
+      "model": "AM1515",
+      "color": "6004",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-602",
+      "model": "AM1515",
+      "color": "602",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-614",
+      "model": "AM1515",
+      "color": "614",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-7104",
+      "model": "AM1515",
+      "color": "7104",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-7133",
+      "model": "AM1515",
+      "color": "7133",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-7160",
+      "model": "AM1515",
+      "color": "7160",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-7191",
+      "model": "AM1515",
+      "color": "7191",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-7191-2",
+      "model": "AM1515",
+      "color": "7191-2",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-7191-6",
+      "model": "AM1515",
+      "color": "7191-6",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-B84",
+      "model": "AM1515",
+      "color": "B84",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1515-X186",
+      "model": "AM1515",
+      "color": "X186",
+      "pricePerMeter": 126.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "AM1719-0100",
+      "model": "AM1719",
+      "color": "0100",
+      "pricePerMeter": 200.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "AM1719-01719-6",
+      "model": "AM1719",
+      "color": "01719-6",
+      "pricePerMeter": 200.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "AM1719-036",
+      "model": "AM1719",
+      "color": "036",
+      "pricePerMeter": 200.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "AM1719-05459",
+      "model": "AM1719",
+      "color": "05459",
+      "pricePerMeter": 200.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "AM1719-05461",
+      "model": "AM1719",
+      "color": "05461",
+      "pricePerMeter": 200.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "AM1719-1261",
+      "model": "AM1719",
+      "color": "1261",
+      "pricePerMeter": 200.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "AM1719-2171",
+      "model": "AM1719",
+      "color": "2171",
+      "pricePerMeter": 200.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "AM1719-5135-7",
+      "model": "AM1719",
+      "color": "5135-7",
+      "pricePerMeter": 200.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "AM1719-608",
+      "model": "AM1719",
+      "color": "608",
+      "pricePerMeter": 200.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "AM1719-811-66",
+      "model": "AM1719",
+      "color": "811-66",
+      "pricePerMeter": 200.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "DM1513-015-3",
+      "model": "DM1513",
+      "color": "015-3",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "DM1513-203-31",
+      "model": "DM1513",
+      "color": "203-31",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "DM1513-242",
+      "model": "DM1513",
+      "color": "242",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "DM1513-B79",
+      "model": "DM1513",
+      "color": "B79",
+      "pricePerMeter": 146.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "2014-0035",
+      "model": "2014",
+      "color": "0035",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-012",
+      "model": "2014",
+      "color": "012",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-01257",
+      "model": "2014",
+      "color": "01257",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-01719-5",
+      "model": "2014",
+      "color": "01719-5",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-01719-6",
+      "model": "2014",
+      "color": "01719-6",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-0544",
+      "model": "2014",
+      "color": "0544",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-1112",
+      "model": "2014",
+      "color": "1112",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-1157",
+      "model": "2014",
+      "color": "1157",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-1399",
+      "model": "2014",
+      "color": "1399",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-2012",
+      "model": "2014",
+      "color": "2012",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-2552",
+      "model": "2014",
+      "color": "2552",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-303-2",
+      "model": "2014",
+      "color": "303-2",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-3311",
+      "model": "2014",
+      "color": "3311",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-5136-7",
+      "model": "2014",
+      "color": "5136-7",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-811-10",
+      "model": "2014",
+      "color": "811-10",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-811-66",
+      "model": "2014",
+      "color": "811-66",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "2014-B-79",
+      "model": "2014",
+      "color": "B-79",
+      "pricePerMeter": 170.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM2034-073",
+      "model": "AM2034",
+      "color": "073",
+      "pricePerMeter": 327.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM2034-152-32",
+      "model": "AM2034",
+      "color": "152-32",
+      "pricePerMeter": 327.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM2034-1647",
+      "model": "AM2034",
+      "color": "1647",
+      "pricePerMeter": 327.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM2034-1719",
+      "model": "AM2034",
+      "color": "1719",
+      "pricePerMeter": 327.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM2034-186",
+      "model": "AM2034",
+      "color": "186",
+      "pricePerMeter": 327.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM2034-5019",
+      "model": "AM2034",
+      "color": "5019",
+      "pricePerMeter": 327.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM2034-612-2",
+      "model": "AM2034",
+      "color": "612-2",
+      "pricePerMeter": 327.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM2034-770",
+      "model": "AM2034",
+      "color": "770",
+      "pricePerMeter": 327.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM2034-B84",
+      "model": "AM2034",
+      "color": "B84",
+      "pricePerMeter": 327.0,
+      "width": 20.0,
+      "additionalSize": 20.0,
+      "img": ""
+    },
+    {
+      "article": "AM2116-1112S",
+      "model": "AM2116",
+      "color": "1112S",
+      "pricePerMeter": 80.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "AM2116-1670",
+      "model": "AM2116",
+      "color": "1670",
+      "pricePerMeter": 80.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "AM2116-3060",
+      "model": "AM2116",
+      "color": "3060",
+      "pricePerMeter": 80.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "AM2116-X926",
+      "model": "AM2116",
+      "color": "X926",
+      "pricePerMeter": 80.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "AM2220-015",
+      "model": "AM2220",
+      "color": "015",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220-073",
+      "model": "AM2220",
+      "color": "073",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220-152-32",
+      "model": "AM2220",
+      "color": "152-32",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220-2171",
+      "model": "AM2220",
+      "color": "2171",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220-2211",
+      "model": "AM2220",
+      "color": "2211",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220-3061",
+      "model": "AM2220",
+      "color": "3061",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220-3114",
+      "model": "AM2220",
+      "color": "3114",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220-5019",
+      "model": "AM2220",
+      "color": "5019",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220-811",
+      "model": "AM2220",
+      "color": "811",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220-811-66",
+      "model": "AM2220",
+      "color": "811-66",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220B-012-36G",
+      "model": "AM2220B",
+      "color": "012-36G",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220B-012-36S",
+      "model": "AM2220B",
+      "color": "012-36S",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220B-2171",
+      "model": "AM2220B",
+      "color": "2171",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2220B-811",
+      "model": "AM2220B",
+      "color": "811",
+      "pricePerMeter": 224.0,
+      "width": 22.5,
+      "additionalSize": 22.5,
+      "img": ""
+    },
+    {
+      "article": "AM2518-011-157W",
+      "model": "AM2518",
+      "color": "011-157W",
+      "pricePerMeter": 231.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "AM2518-032",
+      "model": "AM2518",
+      "color": "032",
+      "pricePerMeter": 231.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "AM2518-1105-44W",
+      "model": "AM2518",
+      "color": "1105-44W",
+      "pricePerMeter": 231.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "AM2518-12-57W",
+      "model": "AM2518",
+      "color": "12-57W",
+      "pricePerMeter": 231.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "AM2518-1284-11",
+      "model": "AM2518",
+      "color": "1284-11",
+      "pricePerMeter": 231.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "AM2518-5019",
+      "model": "AM2518",
+      "color": "5019",
+      "pricePerMeter": 231.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "AM2518-B-84",
+      "model": "AM2518",
+      "color": "B-84",
+      "pricePerMeter": 231.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "AM2518-X-003-5W",
+      "model": "AM2518",
+      "color": "X-003-5W",
+      "pricePerMeter": 231.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "AM2518-X2431W",
+      "model": "AM2518",
+      "color": "X2431W",
+      "pricePerMeter": 231.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "DM2643-2233-5",
+      "model": "DM2643",
+      "color": "2233-5",
+      "pricePerMeter": 335.0,
+      "width": 26.25,
+      "additionalSize": 26.25,
+      "img": ""
+    },
+    {
+      "article": "DM2643-5103",
+      "model": "DM2643",
+      "color": "5103",
+      "pricePerMeter": 335.0,
+      "width": 26.25,
+      "additionalSize": 26.25,
+      "img": ""
+    },
+    {
+      "article": "DM2730-045-5",
+      "model": "DM2730",
+      "color": "045-5",
+      "pricePerMeter": 411.0,
+      "width": 27.0,
+      "additionalSize": 27.0,
+      "img": ""
+    },
+    {
+      "article": "DM2730-190-81",
+      "model": "DM2730",
+      "color": "190-81",
+      "pricePerMeter": 411.0,
+      "width": 27.0,
+      "additionalSize": 27.0,
+      "img": ""
+    },
+    {
+      "article": "DM2730-19156-2",
+      "model": "DM2730",
+      "color": "19156-2",
+      "pricePerMeter": 411.0,
+      "width": 27.0,
+      "additionalSize": 27.0,
+      "img": ""
+    },
+    {
+      "article": "DM2730-3023-1",
+      "model": "DM2730",
+      "color": "3023-1",
+      "pricePerMeter": 411.0,
+      "width": 27.0,
+      "additionalSize": 27.0,
+      "img": ""
+    },
+    {
+      "article": "AM2816-19081",
+      "model": "AM2816",
+      "color": "19081",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-19081S",
+      "model": "AM2816",
+      "color": "19081S",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-1754",
+      "model": "AM2816",
+      "color": "1754",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-5034",
+      "model": "AM2816",
+      "color": "5034",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-5037",
+      "model": "AM2816",
+      "color": "5037",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-5201",
+      "model": "AM2816",
+      "color": "5201",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-5415",
+      "model": "AM2816",
+      "color": "5415",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-7191-3",
+      "model": "AM2816",
+      "color": "7191-3",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-7191-6",
+      "model": "AM2816",
+      "color": "7191-6",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-7191-7",
+      "model": "AM2816",
+      "color": "7191-7",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-7191-8",
+      "model": "AM2816",
+      "color": "7191-8",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-84S",
+      "model": "AM2816",
+      "color": "84S",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816H-0198",
+      "model": "AM2816H",
+      "color": "0198",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816H-052",
+      "model": "AM2816H",
+      "color": "052",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816H-1284-11",
+      "model": "AM2816H",
+      "color": "1284-11",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816H-15129",
+      "model": "AM2816H",
+      "color": "15129",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816H-3318",
+      "model": "AM2816H",
+      "color": "3318",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816H-5019",
+      "model": "AM2816H",
+      "color": "5019",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816H-643",
+      "model": "AM2816H",
+      "color": "643",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2816-X811-10",
+      "model": "AM2816",
+      "color": "X811-10",
+      "pricePerMeter": 256.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2819-2012",
+      "model": "AM2819",
+      "color": "2012",
+      "pricePerMeter": 231.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2819-2137-B",
+      "model": "AM2819",
+      "color": "2137-B",
+      "pricePerMeter": 231.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2819-2211",
+      "model": "AM2819",
+      "color": "2211",
+      "pricePerMeter": 231.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2819-3062",
+      "model": "AM2819",
+      "color": "3062",
+      "pricePerMeter": 231.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2819-5005",
+      "model": "AM2819",
+      "color": "5005",
+      "pricePerMeter": 231.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2819-5019",
+      "model": "AM2819",
+      "color": "5019",
+      "pricePerMeter": 231.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2819-5415",
+      "model": "AM2819",
+      "color": "5415",
+      "pricePerMeter": 231.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "AM2819-84-50",
+      "model": "AM2819",
+      "color": "84-50",
+      "pricePerMeter": 231.0,
+      "width": 28.75,
+      "additionalSize": 28.75,
+      "img": ""
+    },
+    {
+      "article": "R367-1133",
+      "model": "R367",
+      "color": "1133",
+      "pricePerMeter": 312.0,
+      "width": 36.25,
+      "additionalSize": 36.25,
+      "img": ""
+    },
+    {
+      "article": "R367-090",
+      "model": "R367",
+      "color": "090",
+      "pricePerMeter": 312.0,
+      "width": 36.25,
+      "additionalSize": 36.25,
+      "img": ""
+    },
+    {
+      "article": "R367-175-13",
+      "model": "R367",
+      "color": "175-13",
+      "pricePerMeter": 312.0,
+      "width": 36.25,
+      "additionalSize": 36.25,
+      "img": ""
+    },
+    {
+      "article": "R367-183",
+      "model": "R367",
+      "color": "183",
+      "pricePerMeter": 312.0,
+      "width": 36.25,
+      "additionalSize": 36.25,
+      "img": ""
+    },
+    {
+      "article": "R367-3064",
+      "model": "R367",
+      "color": "3064",
+      "pricePerMeter": 312.0,
+      "width": 36.25,
+      "additionalSize": 36.25,
+      "img": ""
+    },
+    {
+      "article": "R367-3065",
+      "model": "R367",
+      "color": "3065",
+      "pricePerMeter": 312.0,
+      "width": 36.25,
+      "additionalSize": 36.25,
+      "img": ""
+    },
+    {
+      "article": "R367-3114-1",
+      "model": "R367",
+      "color": "3114-1",
+      "pricePerMeter": 312.0,
+      "width": 36.25,
+      "additionalSize": 36.25,
+      "img": ""
+    },
+    {
+      "article": "R367-A100",
+      "model": "R367",
+      "color": "A100",
+      "pricePerMeter": 312.0,
+      "width": 36.25,
+      "additionalSize": 36.25,
+      "img": ""
+    },
+    {
+      "article": "AM2920-054-2",
+      "model": "AM2920",
+      "color": "054-2",
+      "pricePerMeter": 144.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "DM3026-05005",
+      "model": "DM3026",
+      "color": "05005",
+      "pricePerMeter": 242.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "DM3026-5184-1",
+      "model": "DM3026",
+      "color": "5184-1",
+      "pricePerMeter": 242.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "DM3217-1719-4",
+      "model": "DM3217",
+      "color": "1719-4",
+      "pricePerMeter": 271.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "DM3217-203-7",
+      "model": "DM3217",
+      "color": "203-7",
+      "pricePerMeter": 271.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "DM3217-2130",
+      "model": "DM3217",
+      "color": "2130",
+      "pricePerMeter": 271.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "DM3217-2141",
+      "model": "DM3217",
+      "color": "2141",
+      "pricePerMeter": 271.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "DM3217-2447",
+      "model": "DM3217",
+      "color": "2447",
+      "pricePerMeter": 271.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "DM3217-5019",
+      "model": "DM3217",
+      "color": "5019",
+      "pricePerMeter": 271.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "AM3220-160-82",
+      "model": "AM3220",
+      "color": "160-82",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "AM3220-1711-1",
+      "model": "AM3220",
+      "color": "1711-1",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "AM3220-2130",
+      "model": "AM3220",
+      "color": "2130",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "AM3220-5135-7",
+      "model": "AM3220",
+      "color": "5135-7",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "AM3220-5250-1",
+      "model": "AM3220",
+      "color": "5250-1",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "AM3220-7172S",
+      "model": "AM3220",
+      "color": "7172S",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "AM3220-7191-3",
+      "model": "AM3220",
+      "color": "7191-3",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "DM3220-0821-9",
+      "model": "DM3220",
+      "color": "0821-9",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "DM3220-1647",
+      "model": "DM3220",
+      "color": "1647",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "DM3220-2130",
+      "model": "DM3220",
+      "color": "2130",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "DM3220-2211",
+      "model": "DM3220",
+      "color": "2211",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "DM3220-6082",
+      "model": "DM3220",
+      "color": "6082",
+      "pricePerMeter": 292.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "AM3222-1284-11",
+      "model": "AM3222",
+      "color": "1284-11",
+      "pricePerMeter": 286.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "AM3222-4001-13",
+      "model": "AM3222",
+      "color": "4001-13",
+      "pricePerMeter": 286.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "SA333-015",
+      "model": "SA333",
+      "color": "015",
+      "pricePerMeter": 216.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "SA333-3",
+      "model": "SA333",
+      "color": "3",
+      "pricePerMeter": 216.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "SA333-3037",
+      "model": "SA333",
+      "color": "3037",
+      "pricePerMeter": 216.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "SA333-608",
+      "model": "SA333",
+      "color": "608",
+      "pricePerMeter": 216.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "SA333-X0100",
+      "model": "SA333",
+      "color": "X0100",
+      "pricePerMeter": 216.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "SA333-X1261",
+      "model": "SA333",
+      "color": "X1261",
+      "pricePerMeter": 216.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "SA333-X273",
+      "model": "SA333",
+      "color": "X273",
+      "pricePerMeter": 216.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "SA333-X811",
+      "model": "SA333",
+      "color": "X811",
+      "pricePerMeter": 216.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-054-2",
+      "model": "AM3422",
+      "color": "054-2",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-0584",
+      "model": "AM3422",
+      "color": "0584",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-1171",
+      "model": "AM3422",
+      "color": "1171",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-1284-11",
+      "model": "AM3422",
+      "color": "1284-11",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-1284-3",
+      "model": "AM3422",
+      "color": "1284-3",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-1416",
+      "model": "AM3422",
+      "color": "1416",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-1648",
+      "model": "AM3422",
+      "color": "1648",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-3062",
+      "model": "AM3422",
+      "color": "3062",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-3114",
+      "model": "AM3422",
+      "color": "3114",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-5019",
+      "model": "AM3422",
+      "color": "5019",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3422-5135-7",
+      "model": "AM3422",
+      "color": "5135-7",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3422-1016",
+      "model": "DM3422",
+      "color": "1016",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3422-1017",
+      "model": "DM3422",
+      "color": "1017",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3422-3062",
+      "model": "DM3422",
+      "color": "3062",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3422-5019",
+      "model": "DM3422",
+      "color": "5019",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3422-5135-7",
+      "model": "DM3422",
+      "color": "5135-7",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3422-826",
+      "model": "DM3422",
+      "color": "826",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3422-843",
+      "model": "DM3422",
+      "color": "843",
+      "pricePerMeter": 370.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-0509-1",
+      "model": "AM3523",
+      "color": "0509-1",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-0584",
+      "model": "AM3523",
+      "color": "0584",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-060-10",
+      "model": "AM3523",
+      "color": "060-10",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-0750-5",
+      "model": "AM3523",
+      "color": "0750-5",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-1284-11",
+      "model": "AM3523",
+      "color": "1284-11",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-1284-3",
+      "model": "AM3523",
+      "color": "1284-3",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-1416",
+      "model": "AM3523",
+      "color": "1416",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-1648",
+      "model": "AM3523",
+      "color": "1648",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-186",
+      "model": "AM3523",
+      "color": "186",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-202-8",
+      "model": "AM3523",
+      "color": "202-8",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-3066",
+      "model": "AM3523",
+      "color": "3066",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-5034",
+      "model": "AM3523",
+      "color": "5034",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-5213",
+      "model": "AM3523",
+      "color": "5213",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-X1473",
+      "model": "AM3523",
+      "color": "X1473",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "AM3523-X811-10",
+      "model": "AM3523",
+      "color": "X811-10",
+      "pricePerMeter": 352.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3625A-3400",
+      "model": "DM3625A",
+      "color": "3400",
+      "pricePerMeter": 370.0,
+      "width": 36.0,
+      "additionalSize": 36.0,
+      "img": ""
+    },
+    {
+      "article": "DM3625A-5303",
+      "model": "DM3625A",
+      "color": "5303",
+      "pricePerMeter": 370.0,
+      "width": 36.0,
+      "additionalSize": 36.0,
+      "img": ""
+    },
+    {
+      "article": "DM3625A-5306",
+      "model": "DM3625A",
+      "color": "5306",
+      "pricePerMeter": 370.0,
+      "width": 36.0,
+      "additionalSize": 36.0,
+      "img": ""
+    },
+    {
+      "article": "DM3625A-X036",
+      "model": "DM3625A",
+      "color": "X036",
+      "pricePerMeter": 370.0,
+      "width": 36.0,
+      "additionalSize": 36.0,
+      "img": ""
+    },
+    {
+      "article": "377-015",
+      "model": "377",
+      "color": "015",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-015-3S",
+      "model": "377",
+      "color": "015-3S",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-036",
+      "model": "377",
+      "color": "036",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-090",
+      "model": "377",
+      "color": "090",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-1176",
+      "model": "377",
+      "color": "1176",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-152",
+      "model": "377",
+      "color": "152",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-2014",
+      "model": "377",
+      "color": "2014",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-2171",
+      "model": "377",
+      "color": "2171",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-3",
+      "model": "377",
+      "color": "3",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-3037",
+      "model": "377",
+      "color": "3037",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-5014",
+      "model": "377",
+      "color": "5014",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-608",
+      "model": "377",
+      "color": "608",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-7104",
+      "model": "377",
+      "color": "7104",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-A100",
+      "model": "377",
+      "color": "A100",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-X0100",
+      "model": "377",
+      "color": "X0100",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-X273",
+      "model": "377",
+      "color": "X273",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "377-X811",
+      "model": "377",
+      "color": "X811",
+      "pricePerMeter": 328.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "4-1176",
+      "model": "4",
+      "color": "1176",
+      "pricePerMeter": 469.0,
+      "width": 55.0,
+      "additionalSize": 55.0,
+      "img": ""
+    },
+    {
+      "article": "4-015",
+      "model": "4",
+      "color": "015",
+      "pricePerMeter": 469.0,
+      "width": 55.0,
+      "additionalSize": 55.0,
+      "img": ""
+    },
+    {
+      "article": "4-015-3S",
+      "model": "4",
+      "color": "015-3S",
+      "pricePerMeter": 469.0,
+      "width": 55.0,
+      "additionalSize": 55.0,
+      "img": ""
+    },
+    {
+      "article": "40V-152",
+      "model": "40V",
+      "color": "152",
+      "pricePerMeter": 242.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "40V-3009",
+      "model": "40V",
+      "color": "3009",
+      "pricePerMeter": 242.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "40V-598",
+      "model": "40V",
+      "color": "598",
+      "pricePerMeter": 242.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "40V-X036-1",
+      "model": "40V",
+      "color": "X036-1",
+      "pricePerMeter": 242.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "40V-X048",
+      "model": "40V",
+      "color": "X048",
+      "pricePerMeter": 242.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "40V-X926-1",
+      "model": "40V",
+      "color": "X926-1",
+      "pricePerMeter": 242.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "AM4118-1416",
+      "model": "AM4118",
+      "color": "1416",
+      "pricePerMeter": 132.0,
+      "width": 41.25,
+      "additionalSize": 41.25,
+      "img": ""
+    },
+    {
+      "article": "AM4118-1684",
+      "model": "AM4118",
+      "color": "1684",
+      "pricePerMeter": 132.0,
+      "width": 41.25,
+      "additionalSize": 41.25,
+      "img": ""
+    },
+    {
+      "article": "DM4014-1007-2",
+      "model": "DM4014",
+      "color": "1007-2",
+      "pricePerMeter": 266.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "DM4014-19149",
+      "model": "DM4014",
+      "color": "19149",
+      "pricePerMeter": 266.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "DM4014-19164-1",
+      "model": "DM4014",
+      "color": "19164-1",
+      "pricePerMeter": 266.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "DM4014-5103",
+      "model": "DM4014",
+      "color": "5103",
+      "pricePerMeter": 266.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "AM4231-0100",
+      "model": "AM4231",
+      "color": "0100",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "AM4231-015",
+      "model": "AM4231",
+      "color": "015",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "AM4231-015-3S",
+      "model": "AM4231",
+      "color": "015-3S",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "AM4231-060",
+      "model": "AM4231",
+      "color": "060",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "AM4231-1136",
+      "model": "AM4231",
+      "color": "1136",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "AM4231-242",
+      "model": "AM4231",
+      "color": "242",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "AM4231-897-4",
+      "model": "AM4231",
+      "color": "897-4",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "AM4231-B84",
+      "model": "AM4231",
+      "color": "B84",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "AM4231-X0100-925",
+      "model": "AM4231",
+      "color": "X0100-925",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "AM4231-X2211",
+      "model": "AM4231",
+      "color": "X2211",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "DM4231M-151-48",
+      "model": "DM4231M",
+      "color": "151-48",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "DM4231M-160-82",
+      "model": "DM4231M",
+      "color": "160-82",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "DM4231M-5135",
+      "model": "DM4231M",
+      "color": "5135",
+      "pricePerMeter": 540.0,
+      "width": 42.5,
+      "additionalSize": 42.5,
+      "img": ""
+    },
+    {
+      "article": "DM4315-014-24",
+      "model": "DM4315",
+      "color": "014-24",
+      "pricePerMeter": 312.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4315-077-2",
+      "model": "DM4315",
+      "color": "077-2",
+      "pricePerMeter": 312.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4315-18155-6",
+      "model": "DM4315",
+      "color": "18155-6",
+      "pricePerMeter": 312.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4315-306",
+      "model": "DM4315",
+      "color": "306",
+      "pricePerMeter": 312.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4325-05108",
+      "model": "DM4325",
+      "color": "05108",
+      "pricePerMeter": 307.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4325-18201-1",
+      "model": "DM4325",
+      "color": "18201-1",
+      "pricePerMeter": 307.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4325-203-7",
+      "model": "DM4325",
+      "color": "203-7",
+      "pricePerMeter": 307.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4325-3114",
+      "model": "DM4325",
+      "color": "3114",
+      "pricePerMeter": 307.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4325-639",
+      "model": "DM4325",
+      "color": "639",
+      "pricePerMeter": 307.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4325-641",
+      "model": "DM4325",
+      "color": "641",
+      "pricePerMeter": 307.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4325-643",
+      "model": "DM4325",
+      "color": "643",
+      "pricePerMeter": 307.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4333-077-1",
+      "model": "DM4333",
+      "color": "077-1",
+      "pricePerMeter": 537.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4333-077-4",
+      "model": "DM4333",
+      "color": "077-4",
+      "pricePerMeter": 537.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4333-156-2",
+      "model": "DM4333",
+      "color": "156-2",
+      "pricePerMeter": 537.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4333-202-1",
+      "model": "DM4333",
+      "color": "202-1",
+      "pricePerMeter": 537.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4333-2747",
+      "model": "DM4333",
+      "color": "2747",
+      "pricePerMeter": 537.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4333-5250-1",
+      "model": "DM4333",
+      "color": "5250-1",
+      "pricePerMeter": 537.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "DM4333-B21",
+      "model": "DM4333",
+      "color": "B21",
+      "pricePerMeter": 537.0,
+      "width": 43.75,
+      "additionalSize": 43.75,
+      "img": ""
+    },
+    {
+      "article": "AM4522-015-3S",
+      "model": "AM4522",
+      "color": "015-3S",
+      "pricePerMeter": 524.0,
+      "width": 45.0,
+      "additionalSize": 45.0,
+      "img": ""
+    },
+    {
+      "article": "AM4522-1158",
+      "model": "AM4522",
+      "color": "1158",
+      "pricePerMeter": 524.0,
+      "width": 45.0,
+      "additionalSize": 45.0,
+      "img": ""
+    },
+    {
+      "article": "AM4522-1225",
+      "model": "AM4522",
+      "color": "1225",
+      "pricePerMeter": 524.0,
+      "width": 45.0,
+      "additionalSize": 45.0,
+      "img": ""
+    },
+    {
+      "article": "AM4522-2144",
+      "model": "AM4522",
+      "color": "2144",
+      "pricePerMeter": 524.0,
+      "width": 45.0,
+      "additionalSize": 45.0,
+      "img": ""
+    },
+    {
+      "article": "AM4522-2171",
+      "model": "AM4522",
+      "color": "2171",
+      "pricePerMeter": 524.0,
+      "width": 45.0,
+      "additionalSize": 45.0,
+      "img": ""
+    },
+    {
+      "article": "AM4522-2219",
+      "model": "AM4522",
+      "color": "2219",
+      "pricePerMeter": 524.0,
+      "width": 45.0,
+      "additionalSize": 45.0,
+      "img": ""
+    },
+    {
+      "article": "AM4522-6210",
+      "model": "AM4522",
+      "color": "6210",
+      "pricePerMeter": 524.0,
+      "width": 45.0,
+      "additionalSize": 45.0,
+      "img": ""
+    },
+    {
+      "article": "AM4522-7104",
+      "model": "AM4522",
+      "color": "7104",
+      "pricePerMeter": 524.0,
+      "width": 45.0,
+      "additionalSize": 45.0,
+      "img": ""
+    },
+    {
+      "article": "AM4522-811-10",
+      "model": "AM4522",
+      "color": "811-10",
+      "pricePerMeter": 524.0,
+      "width": 45.0,
+      "additionalSize": 45.0,
+      "img": ""
+    },
+    {
+      "article": "DM4617-052-62",
+      "model": "DM4617",
+      "color": "052-62",
+      "pricePerMeter": 501.0,
+      "width": 46.25,
+      "additionalSize": 46.25,
+      "img": ""
+    },
+    {
+      "article": "DM4617-1711",
+      "model": "DM4617",
+      "color": "1711",
+      "pricePerMeter": 501.0,
+      "width": 46.25,
+      "additionalSize": 46.25,
+      "img": ""
+    },
+    {
+      "article": "DM4617-5145-1",
+      "model": "DM4617",
+      "color": "5145-1",
+      "pricePerMeter": 501.0,
+      "width": 46.25,
+      "additionalSize": 46.25,
+      "img": ""
+    },
+    {
+      "article": "DM5028-587",
+      "model": "DM5028",
+      "color": "587",
+      "pricePerMeter": 573.0,
+      "width": 50.0,
+      "additionalSize": 50.0,
+      "img": ""
+    },
+    {
+      "article": "DM5028-92-2",
+      "model": "DM5028",
+      "color": "92-2",
+      "pricePerMeter": 573.0,
+      "width": 50.0,
+      "additionalSize": 50.0,
+      "img": ""
+    },
+    {
+      "article": "AM5124-05003",
+      "model": "AM5124",
+      "color": "05003",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5124-05091",
+      "model": "AM5124",
+      "color": "05091",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5124-1171",
+      "model": "AM5124",
+      "color": "1171",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5124-1284-3",
+      "model": "AM5124",
+      "color": "1284-3",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5124-1416",
+      "model": "AM5124",
+      "color": "1416",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5124-1648",
+      "model": "AM5124",
+      "color": "1648",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5124-186",
+      "model": "AM5124",
+      "color": "186",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5124-235",
+      "model": "AM5124",
+      "color": "235",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5124-242",
+      "model": "AM5124",
+      "color": "242",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5124-5034",
+      "model": "AM5124",
+      "color": "5034",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5124-X0100",
+      "model": "AM5124",
+      "color": "X0100",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "DM5124-050-91",
+      "model": "DM5124",
+      "color": "050-91",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "DM5124-05003",
+      "model": "DM5124",
+      "color": "05003",
+      "pricePerMeter": 536.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5126-005-4",
+      "model": "AM5126",
+      "color": "005-4",
+      "pricePerMeter": 564.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5126-1171",
+      "model": "AM5126",
+      "color": "1171",
+      "pricePerMeter": 564.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5126-3066",
+      "model": "AM5126",
+      "color": "3066",
+      "pricePerMeter": 564.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5126-5005",
+      "model": "AM5126",
+      "color": "5005",
+      "pricePerMeter": 564.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5126-B186",
+      "model": "AM5126",
+      "color": "B186",
+      "pricePerMeter": 564.0,
+      "width": 51.25,
+      "additionalSize": 51.25,
+      "img": ""
+    },
+    {
+      "article": "AM5624-015-3",
+      "model": "AM5624",
+      "color": "015-3",
+      "pricePerMeter": 577.0,
+      "width": 56.0,
+      "additionalSize": 56.0,
+      "img": ""
+    },
+    {
+      "article": "AM5624-1139",
+      "model": "AM5624",
+      "color": "1139",
+      "pricePerMeter": 577.0,
+      "width": 56.0,
+      "additionalSize": 56.0,
+      "img": ""
+    },
+    {
+      "article": "AM5624-1159",
+      "model": "AM5624",
+      "color": "1159",
+      "pricePerMeter": 577.0,
+      "width": 56.0,
+      "additionalSize": 56.0,
+      "img": ""
+    },
+    {
+      "article": "AM5624-2171",
+      "model": "AM5624",
+      "color": "2171",
+      "pricePerMeter": 577.0,
+      "width": 56.0,
+      "additionalSize": 56.0,
+      "img": ""
+    },
+    {
+      "article": "AM5624-7104",
+      "model": "AM5624",
+      "color": "7104",
+      "pricePerMeter": 577.0,
+      "width": 56.0,
+      "additionalSize": 56.0,
+      "img": ""
+    },
+    {
+      "article": "AM5624-X811",
+      "model": "AM5624",
+      "color": "X811",
+      "pricePerMeter": 577.0,
+      "width": 56.0,
+      "additionalSize": 56.0,
+      "img": ""
+    },
+    {
+      "article": "AM5835-1171",
+      "model": "AM5835",
+      "color": "1171",
+      "pricePerMeter": 652.0,
+      "width": 58.75,
+      "additionalSize": 58.75,
+      "img": ""
+    },
+    {
+      "article": "AM5835-235",
+      "model": "AM5835",
+      "color": "235",
+      "pricePerMeter": 652.0,
+      "width": 58.75,
+      "additionalSize": 58.75,
+      "img": ""
+    },
+    {
+      "article": "AM5835-242",
+      "model": "AM5835",
+      "color": "242",
+      "pricePerMeter": 652.0,
+      "width": 58.75,
+      "additionalSize": 58.75,
+      "img": ""
+    },
+    {
+      "article": "AM5835-633",
+      "model": "AM5835",
+      "color": "633",
+      "pricePerMeter": 652.0,
+      "width": 58.75,
+      "additionalSize": 58.75,
+      "img": ""
+    },
+    {
+      "article": "AM5835-7505",
+      "model": "AM5835",
+      "color": "7505",
+      "pricePerMeter": 652.0,
+      "width": 58.75,
+      "additionalSize": 58.75,
+      "img": ""
+    },
+    {
+      "article": "DM7616-230",
+      "model": "DM7616",
+      "color": "230",
+      "pricePerMeter": 402.0,
+      "width": 76.25,
+      "additionalSize": 76.25,
+      "img": ""
+    },
+    {
+      "article": "DM7616A-015-3S",
+      "model": "DM7616A",
+      "color": "015-3S",
+      "pricePerMeter": 402.0,
+      "width": 76.25,
+      "additionalSize": 76.25,
+      "img": ""
+    },
+    {
+      "article": "DM7616A-1012",
+      "model": "DM7616A",
+      "color": "1012",
+      "pricePerMeter": 402.0,
+      "width": 76.25,
+      "additionalSize": 76.25,
+      "img": ""
+    },
+    {
+      "article": "DM7616A-202-1",
+      "model": "DM7616A",
+      "color": "202-1",
+      "pricePerMeter": 402.0,
+      "width": 76.25,
+      "additionalSize": 76.25,
+      "img": ""
+    },
+    {
+      "article": "DM7616B-090",
+      "model": "DM7616B",
+      "color": "090",
+      "pricePerMeter": 402.0,
+      "width": 76.25,
+      "additionalSize": 76.25,
+      "img": ""
+    },
+    {
+      "article": "DM7616Б-05091",
+      "model": "DM7616Б",
+      "color": "05091",
+      "pricePerMeter": 402.0,
+      "width": 76.25,
+      "additionalSize": 76.25,
+      "img": ""
+    },
+    {
+      "article": "DM7616Б-5002-1",
+      "model": "DM7616Б",
+      "color": "5002-1",
+      "pricePerMeter": 402.0,
+      "width": 76.25,
+      "additionalSize": 76.25,
+      "img": ""
+    },
+    {
+      "article": "DM7616Б-5003",
+      "model": "DM7616Б",
+      "color": "5003",
+      "pricePerMeter": 402.0,
+      "width": 76.25,
+      "additionalSize": 76.25,
+      "img": ""
+    },
+    {
+      "article": "AM8629-1158",
+      "model": "AM8629",
+      "color": "1158",
+      "pricePerMeter": 714.0,
+      "width": 90.0,
+      "additionalSize": 90.0,
+      "img": ""
+    },
+    {
+      "article": "AM8629-1159",
+      "model": "AM8629",
+      "color": "1159",
+      "pricePerMeter": 714.0,
+      "width": 90.0,
+      "additionalSize": 90.0,
+      "img": ""
+    },
+    {
+      "article": "AM8629-1159-4",
+      "model": "AM8629",
+      "color": "1159-4",
+      "pricePerMeter": 714.0,
+      "width": 90.0,
+      "additionalSize": 90.0,
+      "img": ""
+    },
+    {
+      "article": "AM8629-2219",
+      "model": "AM8629",
+      "color": "2219",
+      "pricePerMeter": 714.0,
+      "width": 90.0,
+      "additionalSize": 90.0,
+      "img": ""
+    },
+    {
+      "article": "AM8629-419-2",
+      "model": "AM8629",
+      "color": "419-2",
+      "pricePerMeter": 714.0,
+      "width": 90.0,
+      "additionalSize": 90.0,
+      "img": ""
+    },
+    {
+      "article": "AM8629-5019",
+      "model": "AM8629",
+      "color": "5019",
+      "pricePerMeter": 714.0,
+      "width": 90.0,
+      "additionalSize": 90.0,
+      "img": ""
+    },
+    {
+      "article": "AM8629-6210",
+      "model": "AM8629",
+      "color": "6210",
+      "pricePerMeter": 714.0,
+      "width": 90.0,
+      "additionalSize": 90.0,
+      "img": ""
+    },
+    {
+      "article": "DM1715-0100",
+      "model": "DM1715",
+      "color": "0100",
+      "pricePerMeter": 191.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "DM1715-011-434",
+      "model": "DM1715",
+      "color": "011-434",
+      "pricePerMeter": 191.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "DM1715-012-57",
+      "model": "DM1715",
+      "color": "012-57",
+      "pricePerMeter": 191.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "DM1715-015",
+      "model": "DM1715",
+      "color": "015",
+      "pricePerMeter": 191.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "DM1715-015-3S",
+      "model": "DM1715",
+      "color": "015-3S",
+      "pricePerMeter": 191.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "DM1715-18232-15",
+      "model": "DM1715",
+      "color": "18232-15",
+      "pricePerMeter": 191.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "DM1715-614",
+      "model": "DM1715",
+      "color": "614",
+      "pricePerMeter": 191.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "DM1715-X054",
+      "model": "DM1715",
+      "color": "X054",
+      "pricePerMeter": 191.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "DM1715-X073",
+      "model": "DM1715",
+      "color": "X073",
+      "pricePerMeter": 191.0,
+      "width": 17.5,
+      "additionalSize": 17.5,
+      "img": ""
+    },
+    {
+      "article": "DM2318-093-5",
+      "model": "DM2318",
+      "color": "093-5",
+      "pricePerMeter": 221.0,
+      "width": 22.0,
+      "additionalSize": 22.0,
+      "img": ""
+    },
+    {
+      "article": "DM2318-202-1",
+      "model": "DM2318",
+      "color": "202-1",
+      "pricePerMeter": 221.0,
+      "width": 22.0,
+      "additionalSize": 22.0,
+      "img": ""
+    },
+    {
+      "article": "DM2318-3064",
+      "model": "DM2318",
+      "color": "3064",
+      "pricePerMeter": 221.0,
+      "width": 22.0,
+      "additionalSize": 22.0,
+      "img": ""
+    },
+    {
+      "article": "DM2318-308",
+      "model": "DM2318",
+      "color": "308",
+      "pricePerMeter": 221.0,
+      "width": 22.0,
+      "additionalSize": 22.0,
+      "img": ""
+    },
+    {
+      "article": "DM2318-801",
+      "model": "DM2318",
+      "color": "801",
+      "pricePerMeter": 221.0,
+      "width": 22.0,
+      "additionalSize": 22.0,
+      "img": ""
+    },
+    {
+      "article": "DM2619-005-1",
+      "model": "DM2619",
+      "color": "005-1",
+      "pricePerMeter": 266.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "DM2619-01670-1",
+      "model": "DM2619",
+      "color": "01670-1",
+      "pricePerMeter": 266.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "DM2619-01719-5",
+      "model": "DM2619",
+      "color": "01719-5",
+      "pricePerMeter": 266.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "DM2619-420-1",
+      "model": "DM2619",
+      "color": "420-1",
+      "pricePerMeter": 266.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "DM2619-5306",
+      "model": "DM2619",
+      "color": "5306",
+      "pricePerMeter": 266.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "DM3020-0491-11",
+      "model": "DM3020",
+      "color": "0491-11",
+      "pricePerMeter": 289.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "DM3029A-045-5",
+      "model": "DM3029A",
+      "color": "045-5",
+      "pricePerMeter": 380.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "DM3029A-19157-1",
+      "model": "DM3029A",
+      "color": "19157-1",
+      "pricePerMeter": 380.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "DM3029A-235",
+      "model": "DM3029A",
+      "color": "235",
+      "pricePerMeter": 380.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "DM3029A-242",
+      "model": "DM3029A",
+      "color": "242",
+      "pricePerMeter": 380.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "DM3424-1139",
+      "model": "DM3424",
+      "color": "1139",
+      "pricePerMeter": 381.0,
+      "width": 33.0,
+      "additionalSize": 33.0,
+      "img": ""
+    },
+    {
+      "article": "DM3424-1647",
+      "model": "DM3424",
+      "color": "1647",
+      "pricePerMeter": 381.0,
+      "width": 33.0,
+      "additionalSize": 33.0,
+      "img": ""
+    },
+    {
+      "article": "DM3424-235",
+      "model": "DM3424",
+      "color": "235",
+      "pricePerMeter": 381.0,
+      "width": 33.0,
+      "additionalSize": 33.0,
+      "img": ""
+    },
+    {
+      "article": "DM3524-1139",
+      "model": "DM3524",
+      "color": "1139",
+      "pricePerMeter": 365.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3524-1861",
+      "model": "DM3524",
+      "color": "1861",
+      "pricePerMeter": 365.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3524-2747",
+      "model": "DM3524",
+      "color": "2747",
+      "pricePerMeter": 365.0,
+      "width": 35.0,
+      "additionalSize": 35.0,
+      "img": ""
+    },
+    {
+      "article": "DM3818-15120-1",
+      "model": "DM3818",
+      "color": "15120-1",
+      "pricePerMeter": 290.0,
+      "width": 37.0,
+      "additionalSize": 37.0,
+      "img": ""
+    },
+    {
+      "article": "DM3818B-18155-6",
+      "model": "DM3818B",
+      "color": "18155-6",
+      "pricePerMeter": 290.0,
+      "width": 37.0,
+      "additionalSize": 37.0,
+      "img": ""
+    },
+    {
+      "article": "DM3818А-876",
+      "model": "DM3818А",
+      "color": "876",
+      "pricePerMeter": 290.0,
+      "width": 37.0,
+      "additionalSize": 37.0,
+      "img": ""
+    },
+    {
+      "article": "DM3818А-877",
+      "model": "DM3818А",
+      "color": "877",
+      "pricePerMeter": 290.0,
+      "width": 37.0,
+      "additionalSize": 37.0,
+      "img": ""
+    },
+    {
+      "article": "DM3818В-191",
+      "model": "DM3818В",
+      "color": "191",
+      "pricePerMeter": 290.0,
+      "width": 37.0,
+      "additionalSize": 37.0,
+      "img": ""
+    },
+    {
+      "article": "DM5223-19077-4",
+      "model": "DM5223",
+      "color": "19077-4",
+      "pricePerMeter": 623.0,
+      "width": 51.0,
+      "additionalSize": 51.0,
+      "img": ""
+    },
+    {
+      "article": "DM5223-2747",
+      "model": "DM5223",
+      "color": "2747",
+      "pricePerMeter": 623.0,
+      "width": 51.0,
+      "additionalSize": 51.0,
+      "img": ""
+    },
+    {
+      "article": "DM5223-308",
+      "model": "DM5223",
+      "color": "308",
+      "pricePerMeter": 623.0,
+      "width": 51.0,
+      "additionalSize": 51.0,
+      "img": ""
+    },
+    {
+      "article": "DM5223-843",
+      "model": "DM5223",
+      "color": "843",
+      "pricePerMeter": 623.0,
+      "width": 51.0,
+      "additionalSize": 51.0,
+      "img": ""
+    },
+    {
+      "article": "DM5527-004",
+      "model": "DM5527",
+      "color": "004",
+      "pricePerMeter": 638.0,
+      "width": 54.0,
+      "additionalSize": 54.0,
+      "img": ""
+    },
+    {
+      "article": "DM5527-1711",
+      "model": "DM5527",
+      "color": "1711",
+      "pricePerMeter": 638.0,
+      "width": 54.0,
+      "additionalSize": 54.0,
+      "img": ""
+    },
+    {
+      "article": "DM5527-19077-1",
+      "model": "DM5527",
+      "color": "19077-1",
+      "pricePerMeter": 638.0,
+      "width": 54.0,
+      "additionalSize": 54.0,
+      "img": ""
+    },
+    {
+      "article": "FM288-0100",
+      "model": "FM288",
+      "color": "0100",
+      "pricePerMeter": 289.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "FM288-036",
+      "model": "FM288",
+      "color": "036",
+      "pricePerMeter": 289.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "FM288-1176",
+      "model": "FM288",
+      "color": "1176",
+      "pricePerMeter": 289.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "FM288-1261",
+      "model": "FM288",
+      "color": "1261",
+      "pricePerMeter": 289.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "FM288-152",
+      "model": "FM288",
+      "color": "152",
+      "pricePerMeter": 289.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "FM288-2171",
+      "model": "FM288",
+      "color": "2171",
+      "pricePerMeter": 289.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "FM288-811",
+      "model": "FM288",
+      "color": "811",
+      "pricePerMeter": 289.0,
+      "width": 25.0,
+      "additionalSize": 25.0,
+      "img": ""
+    },
+    {
+      "article": "LF43-015",
+      "model": "LF43",
+      "color": "015",
+      "pricePerMeter": 190.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "LF43-036",
+      "model": "LF43",
+      "color": "036",
+      "pricePerMeter": 190.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "LF43-2171",
+      "model": "LF43",
+      "color": "2171",
+      "pricePerMeter": 190.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "LF43-3114",
+      "model": "LF43",
+      "color": "3114",
+      "pricePerMeter": 190.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "LF43-6",
+      "model": "LF43",
+      "color": "6",
+      "pricePerMeter": 190.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "LF43-608",
+      "model": "LF43",
+      "color": "608",
+      "pricePerMeter": 190.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "LF43-X0100",
+      "model": "LF43",
+      "color": "X0100",
+      "pricePerMeter": 190.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "LF43-X811",
+      "model": "LF43",
+      "color": "X811",
+      "pricePerMeter": 190.0,
+      "width": 21.25,
+      "additionalSize": 21.25,
+      "img": ""
+    },
+    {
+      "article": "ML093-015",
+      "model": "ML093",
+      "color": "015",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "ML093-036",
+      "model": "ML093",
+      "color": "036",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "ML093-1112",
+      "model": "ML093",
+      "color": "1112",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "ML093-16082",
+      "model": "ML093",
+      "color": "16082",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "ML093-302-31",
+      "model": "ML093",
+      "color": "302-31",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "ML093-3037",
+      "model": "ML093",
+      "color": "3037",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "ML093-3061",
+      "model": "ML093",
+      "color": "3061",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "ML093-5019",
+      "model": "ML093",
+      "color": "5019",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "ML093-5135-7",
+      "model": "ML093",
+      "color": "5135-7",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "ML093-811",
+      "model": "ML093",
+      "color": "811",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "ML093-X273",
+      "model": "ML093",
+      "color": "X273",
+      "pricePerMeter": 263.0,
+      "width": 32.5,
+      "additionalSize": 32.5,
+      "img": ""
+    },
+    {
+      "article": "R0001-015",
+      "model": "R0001",
+      "color": "015",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "R0001-015-3S",
+      "model": "R0001",
+      "color": "015-3S",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "R0001-1120",
+      "model": "R0001",
+      "color": "1120",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "R0001-3055",
+      "model": "R0001",
+      "color": "3055",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "R0001-X811",
+      "model": "R0001",
+      "color": "X811",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "R0004-015",
+      "model": "R0004",
+      "color": "015",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "R0004-1120",
+      "model": "R0004",
+      "color": "1120",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "R001-015",
+      "model": "R001",
+      "color": "015",
+      "pricePerMeter": 404.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "R001-1120",
+      "model": "R001",
+      "color": "1120",
+      "pricePerMeter": 404.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "R001-3055",
+      "model": "R001",
+      "color": "3055",
+      "pricePerMeter": 404.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "R001-811-10",
+      "model": "R001",
+      "color": "811-10",
+      "pricePerMeter": 404.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "R16-015",
+      "model": "R16",
+      "color": "015",
+      "pricePerMeter": 474.0,
+      "width": 60.0,
+      "additionalSize": 60.0,
+      "img": ""
+    },
+    {
+      "article": "R16-015-3S",
+      "model": "R16",
+      "color": "015-3S",
+      "pricePerMeter": 474.0,
+      "width": 60.0,
+      "additionalSize": 60.0,
+      "img": ""
+    },
+    {
+      "article": "R16-1159",
+      "model": "R16",
+      "color": "1159",
+      "pricePerMeter": 474.0,
+      "width": 60.0,
+      "additionalSize": 60.0,
+      "img": ""
+    },
+    {
+      "article": "R16-3055",
+      "model": "R16",
+      "color": "3055",
+      "pricePerMeter": 474.0,
+      "width": 60.0,
+      "additionalSize": 60.0,
+      "img": ""
+    },
+    {
+      "article": "R16-X811",
+      "model": "R16",
+      "color": "X811",
+      "pricePerMeter": 474.0,
+      "width": 60.0,
+      "additionalSize": 60.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-015-3S",
+      "model": "SA327",
+      "color": "015-3S",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-090",
+      "model": "SA327",
+      "color": "090",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-152",
+      "model": "SA327",
+      "color": "152",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-2171",
+      "model": "SA327",
+      "color": "2171",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-3037",
+      "model": "SA327",
+      "color": "3037",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-3061",
+      "model": "SA327",
+      "color": "3061",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-3114-2",
+      "model": "SA327",
+      "color": "3114-2",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-5",
+      "model": "SA327",
+      "color": "5",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-6",
+      "model": "SA327",
+      "color": "6",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-7104",
+      "model": "SA327",
+      "color": "7104",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-F036",
+      "model": "SA327",
+      "color": "F036",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-X0100",
+      "model": "SA327",
+      "color": "X0100",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-X036-1",
+      "model": "SA327",
+      "color": "X036-1",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-X048-2",
+      "model": "SA327",
+      "color": "X048-2",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-X1261",
+      "model": "SA327",
+      "color": "X1261",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SA327-X811",
+      "model": "SA327",
+      "color": "X811",
+      "pricePerMeter": 225.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SM0004-015-3S",
+      "model": "SM0004",
+      "color": "015-3S",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SM0004-015",
+      "model": "SM0004",
+      "color": "015",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SM0004-1120",
+      "model": "SM0004",
+      "color": "1120",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SM0006-015-3S",
+      "model": "SM0006",
+      "color": "015-3S",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SM0006-1120",
+      "model": "SM0006",
+      "color": "1120",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SM0006-186",
+      "model": "SM0006",
+      "color": "186",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SM0006-3114-3",
+      "model": "SM0006",
+      "color": "3114-3",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SM0006-5019",
+      "model": "SM0006",
+      "color": "5019",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SM0006-X811",
+      "model": "SM0006",
+      "color": "X811",
+      "pricePerMeter": 293.0,
+      "width": 30.0,
+      "additionalSize": 30.0,
+      "img": ""
+    },
+    {
+      "article": "SM004-015",
+      "model": "SM004",
+      "color": "015",
+      "pricePerMeter": 404.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "SM004-015-3S",
+      "model": "SM004",
+      "color": "015-3S",
+      "pricePerMeter": 404.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "SM004-1120",
+      "model": "SM004",
+      "color": "1120",
+      "pricePerMeter": 404.0,
+      "width": 40.0,
+      "additionalSize": 40.0,
+      "img": ""
+    },
+    {
+      "article": "SM13-015",
+      "model": "SM13",
+      "color": "015",
+      "pricePerMeter": 108.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "SM13-015-3S",
+      "model": "SM13",
+      "color": "015-3S",
+      "pricePerMeter": 108.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "SM13-152",
+      "model": "SM13",
+      "color": "152",
+      "pricePerMeter": 108.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "SM13-1A",
+      "model": "SM13",
+      "color": "1A",
+      "pricePerMeter": 108.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "SM13-2171",
+      "model": "SM13",
+      "color": "2171",
+      "pricePerMeter": 108.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "SM13-453",
+      "model": "SM13",
+      "color": "453",
+      "pricePerMeter": 108.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "SM13-5198",
+      "model": "SM13",
+      "color": "5198",
+      "pricePerMeter": 108.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "SM13-580",
+      "model": "SM13",
+      "color": "580",
+      "pricePerMeter": 108.0,
+      "width": 15.0,
+      "additionalSize": 15.0,
+      "img": ""
+    },
+    {
+      "article": "БЕЗ БАГЕТА",
+      "model": "БЕЗ БАГЕТА",
+      "color": "",
+      "pricePerMeter": 0.0,
+      "width": 0.0,
+      "additionalSize": 0.0,
+      "img": ""
+    }
+  ],
+  "passepartout": [
+    {
+      "article": "1005",
+      "name": "1005",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1014",
+      "name": "1014",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1015",
+      "name": "1015",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1016",
+      "name": "1016",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1019",
+      "name": "1019",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1021",
+      "name": "1021",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1022",
+      "name": "1022",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1023",
+      "name": "1023",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1027",
+      "name": "1027",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1031",
+      "name": "1031",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1032",
+      "name": "1032",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1036",
+      "name": "1036",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1037",
+      "name": "1037",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1042",
+      "name": "1042",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1044",
+      "name": "1044",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1045",
+      "name": "1045",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1046",
+      "name": "1046",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1048",
+      "name": "1048",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1049",
+      "name": "1049",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1050",
+      "name": "1050",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1053",
+      "name": "1053",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1055",
+      "name": "1055",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1056",
+      "name": "1056",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1059",
+      "name": "1059",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "2019",
+      "name": "2019",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "170",
+      "name": "170",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "171",
+      "name": "171",
+      "pricePerM2": 300.0
+    },
+    {
+      "article": "1014-A",
+      "name": "1014-A",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1015-A",
+      "name": "1015-A",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1018",
+      "name": "1018",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1027-A",
+      "name": "1027-A",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1070",
+      "name": "1070",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1071",
+      "name": "1071",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1103",
+      "name": "1103",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1109",
+      "name": "1109",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1126",
+      "name": "1126",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1151",
+      "name": "1151",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1160",
+      "name": "1160",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1162",
+      "name": "1162",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "1163",
+      "name": "1163",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "2033",
+      "name": "2033",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "2091",
+      "name": "2091",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "4001",
+      "name": "4001",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "4003",
+      "name": "4003",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "4004",
+      "name": "4004",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "4005",
+      "name": "4005",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "5004",
+      "name": "5004",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "5005",
+      "name": "5005",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "5006",
+      "name": "5006",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "5007",
+      "name": "5007",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "5008",
+      "name": "5008",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "5011",
+      "name": "5011",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "8019",
+      "name": "8019",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "8020",
+      "name": "8020",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "404",
+      "name": "404",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "409",
+      "name": "409",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "419",
+      "name": "419",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "306",
+      "name": "306",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "416",
+      "name": "416",
+      "pricePerM2": 350.0
+    },
+    {
+      "article": "301",
+      "name": "301",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "308",
+      "name": "308",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "4006",
+      "name": "4006",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "4009",
+      "name": "4009",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "5055",
+      "name": "5055",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "8003",
+      "name": "8003",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "8005",
+      "name": "8005",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "8006",
+      "name": "8006",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "8007",
+      "name": "8007",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "8008",
+      "name": "8008",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "8009",
+      "name": "8009",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "8010",
+      "name": "8010",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "4418",
+      "name": "4418",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "4420",
+      "name": "4420",
+      "pricePerM2": 430.0
+    },
+    {
+      "article": "6002",
+      "name": "6002",
+      "pricePerM2": 620.0
+    },
+    {
+      "article": "6003",
+      "name": "6003",
+      "pricePerM2": 620.0
+    },
+    {
+      "article": "6004",
+      "name": "6004",
+      "pricePerM2": 620.0
+    },
+    {
+      "article": "6005",
+      "name": "6005",
+      "pricePerM2": 620.0
+    },
+    {
+      "article": "6006",
+      "name": "6006",
+      "pricePerM2": 620.0
+    },
+    {
+      "article": "6007",
+      "name": "6007",
+      "pricePerM2": 620.0
+    },
+    {
+      "article": "6008",
+      "name": "6008",
+      "pricePerM2": 620.0
+    },
+    {
+      "article": "6009",
+      "name": "6009",
+      "pricePerM2": 620.0
+    },
+    {
+      "article": "6010",
+      "name": "6010",
+      "pricePerM2": 620.0
+    },
+    {
+      "article": "KS0881",
+      "name": "KS0881",
+      "pricePerM2": 920.0
+    },
+    {
+      "article": "764",
+      "name": "764",
+      "pricePerM2": 2620.0
+    },
+    {
+      "article": "787",
+      "name": "787",
+      "pricePerM2": 2620.0
+    },
+    {
+      "article": "780",
+      "name": "780",
+      "pricePerM2": 2620.0
+    },
+    {
+      "article": "776",
+      "name": "776",
+      "pricePerM2": 2620.0
+    },
+    {
+      "article": "760",
+      "name": "760",
+      "pricePerM2": 2620.0
+    },
+    {
+      "article": "757",
+      "name": "757",
+      "pricePerM2": 2620.0
+    },
+    {
+      "article": "752",
+      "name": "752",
+      "pricePerM2": 2620.0
+    },
+    {
+      "article": "766",
+      "name": "766",
+      "pricePerM2": 2620.0
+    },
+    {
+      "article": "797",
+      "name": "797",
+      "pricePerM2": 3015.0
+    },
+    {
+      "article": "795",
+      "name": "795",
+      "pricePerM2": 3015.0
+    },
+    {
+      "article": "798",
+      "name": "798",
+      "pricePerM2": 3015.0
+    },
+    {
+      "article": "796",
+      "name": "796",
+      "pricePerM2": 3015.0
+    },
+    {
+      "article": "502",
+      "name": "502",
+      "pricePerM2": 1280.0
+    },
+    {
+      "article": "505",
+      "name": "505",
+      "pricePerM2": 1280.0
+    },
+    {
+      "article": "959",
+      "name": "959",
+      "pricePerM2": 2320.0
+    },
+    {
+      "article": "961",
+      "name": "961",
+      "pricePerM2": 2320.0
+    },
+    {
+      "article": "969",
+      "name": "969",
+      "pricePerM2": 2320.0
+    },
+    {
+      "article": "111",
+      "name": "111",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "130",
+      "name": "130",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "187",
+      "name": "187",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "125",
+      "name": "125",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "179",
+      "name": "179",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "194",
+      "name": "194",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "196",
+      "name": "196",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "131",
+      "name": "131",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "156",
+      "name": "156",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "112",
+      "name": "112",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "188",
+      "name": "188",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "164",
+      "name": "164",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "149",
+      "name": "149",
+      "pricePerM2": 1155.0
+    },
+    {
+      "article": "705",
+      "name": "705",
+      "pricePerM2": 2550.0
+    },
+    {
+      "article": "712",
+      "name": "712",
+      "pricePerM2": 2550.0
+    },
+    {
+      "article": "739",
+      "name": "739",
+      "pricePerM2": 2550.0
+    },
+    {
+      "article": "702",
+      "name": "702",
+      "pricePerM2": 2550.0
+    },
+    {
+      "article": "W232",
+      "name": "W232",
+      "pricePerM2": 1795.0
+    },
+    {
+      "article": "W233",
+      "name": "W233",
+      "pricePerM2": 1795.0
+    },
+    {
+      "article": "N1003",
+      "name": "N1003",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1004",
+      "name": "N1004",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1005",
+      "name": "N1005",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1007",
+      "name": "N1007",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1018",
+      "name": "N1018",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1022",
+      "name": "N1022",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1025",
+      "name": "N1025",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1027",
+      "name": "N1027",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1033",
+      "name": "N1033",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1037",
+      "name": "N1037",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1039",
+      "name": "N1039",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1044",
+      "name": "N1044",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1045",
+      "name": "N1045",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1045",
+      "name": "N1045",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1050",
+      "name": "N1050",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1056",
+      "name": "N1056",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1059",
+      "name": "N1059",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1062",
+      "name": "N1062",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1067",
+      "name": "N1067",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1076",
+      "name": "N1076",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1080",
+      "name": "N1080",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1124",
+      "name": "N1124",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1143",
+      "name": "N1143",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1148",
+      "name": "N1148",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1163",
+      "name": "N1163",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1165",
+      "name": "N1165",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1172",
+      "name": "N1172",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1178",
+      "name": "N1178",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1181",
+      "name": "N1181",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N1183",
+      "name": "N1183",
+      "pricePerM2": 1110.0
+    },
+    {
+      "article": "N8806",
+      "name": "N8806",
+      "pricePerM2": 1220.0
+    },
+    {
+      "article": "N8807",
+      "name": "N8807",
+      "pricePerM2": 1220.0
+    },
+    {
+      "article": "N8808",
+      "name": "N8808",
+      "pricePerM2": 1220.0
+    },
+    {
+      "article": "N8810",
+      "name": "N8810",
+      "pricePerM2": 1220.0
+    },
+    {
+      "article": "N8812",
+      "name": "N8812",
+      "pricePerM2": 1220.0
+    },
+    {
+      "article": "N8813",
+      "name": "N8813",
+      "pricePerM2": 1220.0
+    },
+    {
+      "article": "N8814",
+      "name": "N8814",
+      "pricePerM2": 1220.0
+    },
+    {
+      "article": "513",
+      "name": "513",
+      "pricePerM2": 1480.0
+    },
+    {
+      "article": "514",
+      "name": "514",
+      "pricePerM2": 1480.0
+    },
+    {
+      "article": "515",
+      "name": "515",
+      "pricePerM2": 1480.0
+    },
+    {
+      "article": "N8803",
+      "name": "N8803",
+      "pricePerM2": 1480.0
+    },
+    {
+      "article": "N8804",
+      "name": "N8804",
+      "pricePerM2": 1480.0
+    },
+    {
+      "article": "N8811",
+      "name": "N8811",
+      "pricePerM2": 1480.0
+    },
+    {
+      "article": "L101",
+      "name": "L101",
+      "pricePerM2": 1990.0
+    },
+    {
+      "article": "L103",
+      "name": "L103",
+      "pricePerM2": 1990.0
+    },
+    {
+      "article": "L105",
+      "name": "L105",
+      "pricePerM2": 1990.0
+    },
+    {
+      "article": "L106",
+      "name": "L106",
+      "pricePerM2": 1990.0
+    },
+    {
+      "article": "L109",
+      "name": "L109",
+      "pricePerM2": 1990.0
+    }
+  ],
+  "components": {
+    "innerWall": [
+      {
+        "name": "ДВП",
+        "pricePerM2": 425.0,
+        "pricePerMeter": 0.0,
+        "type": "area"
+      },
+      {
+        "name": "ДВП + підложка",
+        "pricePerM2": 450.0,
+        "pricePerMeter": 0.0,
+        "type": "area"
+      },
+      {
+        "name": "Підрамник",
+        "pricePerM2": 0.0,
+        "pricePerMeter": 136.0,
+        "type": "perimeter"
+      },
+      {
+        "name": "Підрамник + ДВП",
+        "pricePerM2": 425.0,
+        "pricePerMeter": 136.0,
+        "type": "combined"
+      },
+      {
+        "name": "Без нічого",
+        "pricePerM2": 0.0,
+        "pricePerMeter": 0.0,
+        "type": "none"
+      }
+    ],
+    "glass": [
+      {
+        "name": "Скло звичайне",
+        "pricePerM2": 1265.0
+      },
+      {
+        "name": "Скло антиблікове",
+        "pricePerM2": 1335.0
+      },
+      {
+        "name": "Скло акрилове",
+        "pricePerM2": 1045.0
+      },
+      {
+        "name": "Без скла",
+        "pricePerM2": 0.0
+      }
+    ],
+    "backWall": [
+      {
+        "name": "Задник картон",
+        "pricePerM2": 220.0
+      },
+      {
+        "name": "Задник ДВП",
+        "pricePerM2": 345.0
+      },
+      {
+        "name": "Без задника",
+        "pricePerM2": 0.0
+      }
+    ],
+    "mounting": [
+      {
+        "name": "Вушка, пара",
+        "price": 10.0
+      },
+      {
+        "name": "Крокодил / Фотовушко",
+        "price": 10.0
+      },
+      {
+        "name": "Ніжка",
+        "price": 25.0
+      },
+      {
+        "name": "Ніжка + вушко",
+        "price": 38.0
+      },
+      {
+        "name": "Нитка + вушко",
+        "price": 30.0
+      },
+      {
+        "name": "Нитка + ніжка + вушко",
+        "price": 55.0
+      },
+      {
+        "name": "Без кріплення",
+        "price": 0.0
+      }
+    ]
+  },
+  "workTypes": [
+    {
+      "name": "Без роботи",
+      "price": 0.0,
+      "type": "fixed"
+    },
+    {
+      "name": "Зшивка рамки",
+      "price": 15.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Алмазна мозаїка",
+      "price": 80.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Натяжка",
+      "price": 52.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Натяжка + 1 паспарту",
+      "price": 57.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Натяжка + 2 паспарту",
+      "price": 70.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Оформлення роботи",
+      "price": 60.0,
+      "type": "fixed"
+    },
+    {
+      "name": "Оформлення роботи + паспарту",
+      "price": 95.0,
+      "type": "fixed"
+    },
+    {
+      "name": "Встановлення годинника",
+      "price": 440.0,
+      "type": "fixed"
+    },
+    {
+      "name": "Встановлення годинника + механізм",
+      "price": 520.0,
+      "type": "fixed"
+    },
+    {
+      "name": "Порізка паспарту",
+      "price": 52.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Порізка нестандартного паспарту",
+      "price": 80.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Натяжка + нестандартне паспарту",
+      "price": 86.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Натяжка на підрамник",
+      "price": 103.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Галерейна натяжка на підрамник",
+      "price": 132.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Триптих",
+      "price": 250.0,
+      "type": "fixed"
+    },
+    {
+      "name": "Демонтаж + натяжка",
+      "price": 80.0,
+      "type": "per_meter"
+    },
+    {
+      "name": "Демонтаж + оформлення",
+      "price": 52.0,
+      "type": "per_meter"
+    }
+  ]
+}
